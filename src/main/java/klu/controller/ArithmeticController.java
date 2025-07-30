@@ -15,5 +15,10 @@ public class ArithmeticController {
 	{
 		return "Addition = " + (a+b);
 	}
+	@GetMapping("/sub/{A}/{B}")
+	public String sub(@PathVariable("A") int a, @PathVariable("B") int b)
+	{
+		return "Sub = " + (a-b);
+	}
 	
 }
